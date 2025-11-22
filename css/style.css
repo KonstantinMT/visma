@@ -339,12 +339,14 @@ header{
     color: #FFFFFF;
     margin-left: 40px;
     letter-spacing: 2px;
+    margin-right: 40px;
 }
 
 .section-22-div-21 span{
     font-size: 19px;
     color: #FFFFFF;
     margin-left: 40px;
+    margin-right: 40px;
 }
 
 @media(max-width: 1260px){
